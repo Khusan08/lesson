@@ -1,0 +1,60 @@
+<odoo>
+  <data>
+    <!-- explicit list view definition -->
+<!--
+    <record model="ir.ui.view" id="lesson.list">
+      <field name="name">lesson list</field>
+      <field name="model">lesson.lesson</field>
+      <field name="arch" type="xml">
+        <list>
+          <field name="name"/>
+          <field name="value"/>
+          <field name="value2"/>
+        </list>
+      </field>
+    </record>
+-->
+
+    <!-- actions opening views on models -->
+<!--
+    <record model="ir.actions.act_window" id="lesson.action_window">
+      <field name="name">lesson window</field>
+      <field name="res_model">lesson.lesson</field>
+      <field name="view_mode">list,form</field>
+    </record>
+-->
+
+    <!-- server action to the one above -->
+<!--
+    <record model="ir.actions.server" id="lesson.action_server">
+      <field name="name">lesson server</field>
+      <field name="model_id" ref="model_lesson_lesson"/>
+      <field name="state">code</field>
+      <field name="code">
+        action = {
+          "type": "ir.actions.act_window",
+          "view_mode": "list,form",
+          "res_model": model._name,
+        }
+      </field>
+    </record>
+-->
+
+    <!-- Top menu item -->
+<!--
+    <menuitem name="lesson" id="lesson.menu_root"/>
+-->
+    <!-- menu categories -->
+<!--
+    <menuitem name="Menu 1" id="lesson.menu_1" parent="lesson.menu_root"/>
+    <menuitem name="Menu 2" id="lesson.menu_2" parent="lesson.menu_root"/>
+-->
+    <!-- actions -->
+<!--
+    <menuitem name="List" id="lesson.menu_1_list" parent="lesson.menu_1"
+              action="lesson.action_window"/>
+    <menuitem name="Server to list" id="lesson" parent="lesson.menu_2"
+              action="lesson.action_server"/>
+-->
+  </data>
+</odoo>
