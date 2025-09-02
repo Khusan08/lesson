@@ -1,46 +1,48 @@
 <odoo>
-    <record id="view_service_technician_list" model="ir.ui.view">
-        <field name="name">service.technician.list</field>
+    <!-- Ustalar Tree -->
+    <record id="view_service_technician_tree" model="ir.ui.view">
+        <field name="name">service.technician.tree</field>
         <field name="model">service.technician</field>
         <field name="arch" type="xml">
-            <list string="Technicians">
+            <list>
                 <field name="name"/>
                 <field name="code"/>
-                <field name="is_active"/>
+                <field name="center_id"/>
                 <field name="phone"/>
                 <field name="email"/>
-                <field name="specialty"/>
-                <field name="order_count"/>
+                <field name="capacity_per_day"/>
+                <field name="active_order_count"/>
+                <field name="done_order_count"/>
             </list>
         </field>
     </record>
 
+    <!-- Ustalar Form -->
     <record id="view_service_technician_form" model="ir.ui.view">
         <field name="name">service.technician.form</field>
         <field name="model">service.technician</field>
         <field name="arch" type="xml">
-            <form string="Service Technician">
+            <form string="Usta">
                 <sheet>
                     <group>
                         <field name="name"/>
                         <field name="code"/>
                         <field name="is_active"/>
+                        <field name="center_id"/>
                         <field name="phone"/>
                         <field name="email"/>
                         <field name="specialty"/>
+                        <field name="hire_date"/>
                         <field name="capacity_per_day"/>
-                        <field name="country_id"/>
-                        <field name="state_ids"/>
-                        <field name="district_ids"/>
-                        <field name="center_ids"/>
                     </group>
                     <notebook>
-                        <page string="Orders">
+                        <page string="Buyurtmalar">
                             <field name="order_ids">
                                 <list>
                                     <field name="name"/>
-                                    <field name="state"/>
                                     <field name="order_date"/>
+                                    <field name="state"/>
+                                    <field name="total_amount"/>
                                 </list>
                             </field>
                         </page>
@@ -48,5 +50,12 @@
                 </sheet>
             </form>
         </field>
+    </record>
+
+    <!-- Action -->
+    <record id="action_service_technician" model="ir.actions.act_window">
+        <field name="name">Ustalar</field>
+        <field name="res_model">service.technician</field>
+        <field name="view_mode">list,form</field>
     </record>
 </odoo>

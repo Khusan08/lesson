@@ -1,0 +1,12 @@
+<!-- views/service_menu.xml -->
+<odoo>
+    <menuitem id="menu_service_root" name="Service Management" sequence="10"/>
+    <menuitem id="menu_service_country" name="Davlatlar" parent="menu_service_root" action="action_service_country" sequence="1"/>
+    <menuitem id="menu_service_state"  name="Viloyatlar" parent="menu_service_root" action="action_service_state" sequence="2"/>
+    <menuitem id="menu_service_district" name="Tumanlar" parent="menu_service_root" action="action_service_district" sequence="3"/>
+    <menuitem id="menu_service_centers" name="Servis markazlari" parent="menu_service_root" action="action_service_center"/>
+    <menuitem id="menu_service_orders" name="Buyurtmalar" parent="menu_service_root" action="action_service_order"/>
+    <menuitem id="menu_service_payments" name="To'lovlar" parent="menu_service_root" action="action_service_payment"/>
+    <menuitem id="menu_service_customers" name="Mijozlar" parent="menu_service_root" action="action_service_customer"/>
+    <menuitem id="menu_service_technician" name="Ustalar" parent="menu_service_root" action="action_service_technician"/>
+</odoo>
