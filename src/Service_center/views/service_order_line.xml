@@ -1,0 +1,16 @@
+<!-- service_center/views/service_order_line_views.xml -->
+<odoo>
+  <record id="view_service_order_line_tree" model="ir.ui.view">
+    <field name="name">service.order.line.tree</field>
+    <field name="model">service.order.line</field>
+    <field name="arch" type="xml">
+      <list>
+        <field name="order_id"/>
+        <field name="part_id"/>
+        <field name="description"/>
+        <field name="quantity"/>
+        <field name="price_unit"/>
+      </list>
+    </field>
+  </record>
+</odoo>
